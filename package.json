@@ -69,7 +69,7 @@
     "eslint-plugin-jsx-a11y": {
       "eslint": "$eslint"
     },
-    "minimatch@>=7.0.0 <11.0.1": "^11.0.4",
+    "minimatch@>=7.0.0 <11.0.1": "^11.0.10",
     "tar": "^8.1.3"
   }
 }
