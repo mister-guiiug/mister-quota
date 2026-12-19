@@ -35,14 +35,14 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@mister-guiiug/dev-pwa-config": "^6.42.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/sql.js": "^1.16.1",
     "@vitejs/plugin-react": "^6.3.1",
     "concurrently": "^10.1.0",
-    "electron": "^45.7.0",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
@@ -70,6 +70,6 @@
       "eslint": "$eslint"
     },
     "minimatch@>=7.0.0 <11.0.1": "^11.0.10",
-    "tar": "^8.1.9"
+    "tar": "^8.1.10"
   }
 }
